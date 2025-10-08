@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-practica-06/static/css/main.e6c13ad2.css",
+    "main.js": "/react-practica-06/static/js/main.49e128a4.js",
+    "static/js/488.61ffb874.chunk.js": "/react-practica-06/static/js/488.61ffb874.chunk.js",
+    "index.html": "/react-practica-06/index.html",
+    "main.e6c13ad2.css.map": "/react-practica-06/static/css/main.e6c13ad2.css.map",
+    "main.49e128a4.js.map": "/react-practica-06/static/js/main.49e128a4.js.map",
+    "488.61ffb874.chunk.js.map": "/react-practica-06/static/js/488.61ffb874.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.49e128a4.js"
+  ]
+}
